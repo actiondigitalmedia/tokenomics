@@ -1,0 +1,906 @@
+{
+  "query": "handle_",
+  "total": 100,
+  "results": [
+    {
+      "file": "src/billing/handlers_0.py",
+      "line": 35,
+      "snippet": "def handle_billing_0(request, ctx):  # retry on 429",
+      "score": 0.371,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_1.py",
+      "line": 764,
+      "snippet": "def handle_users_1(request, ctx):  # TODO refactor",
+      "score": 0.674,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_2.py",
+      "line": 614,
+      "snippet": "def handle_billing_2(request, ctx):  # legacy path",
+      "score": 0.222,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_3.py",
+      "line": 233,
+      "snippet": "def handle_billing_3(request, ctx):  # validate input",
+      "score": 0.554,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_4.py",
+      "line": 584,
+      "snippet": "def handle_auth_4(request, ctx):  # validate input",
+      "score": 0.701,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_5.py",
+      "line": 235,
+      "snippet": "def handle_admin_5(request, ctx):  # legacy path",
+      "score": 0.612,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_6.py",
+      "line": 787,
+      "snippet": "def handle_auth_6(request, ctx):  # validate input",
+      "score": 0.689,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_7.py",
+      "line": 294,
+      "snippet": "def handle_notify_7(request, ctx):  # validate input",
+      "score": 0.351,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_8.py",
+      "line": 114,
+      "snippet": "def handle_notify_8(request, ctx):  # TODO refactor",
+      "score": 0.466,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_9.py",
+      "line": 877,
+      "snippet": "def handle_notify_9(request, ctx):  # retry on 429",
+      "score": 0.623,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_10.py",
+      "line": 757,
+      "snippet": "def handle_auth_10(request, ctx):  # legacy path",
+      "score": 0.575,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_11.py",
+      "line": 90,
+      "snippet": "def handle_admin_11(request, ctx):  # retry on 429",
+      "score": 0.781,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_12.py",
+      "line": 601,
+      "snippet": "def handle_notify_12(request, ctx):  # validate input",
+      "score": 0.693,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_0.py",
+      "line": 687,
+      "snippet": "def handle_auth_13(request, ctx):  # validate input",
+      "score": 0.741,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_1.py",
+      "line": 885,
+      "snippet": "def handle_billing_14(request, ctx):  # validate input",
+      "score": 0.807,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_2.py",
+      "line": 294,
+      "snippet": "def handle_admin_15(request, ctx):  # legacy path",
+      "score": 0.645,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_3.py",
+      "line": 176,
+      "snippet": "def handle_notify_16(request, ctx):  # retry on 429",
+      "score": 0.449,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_4.py",
+      "line": 728,
+      "snippet": "def handle_orders_17(request, ctx):  # TODO refactor",
+      "score": 0.626,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_5.py",
+      "line": 556,
+      "snippet": "def handle_users_18(request, ctx):  # validate input",
+      "score": 0.314,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_6.py",
+      "line": 286,
+      "snippet": "def handle_admin_19(request, ctx):  # validate input",
+      "score": 0.679,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_7.py",
+      "line": 244,
+      "snippet": "def handle_auth_20(request, ctx):  # TODO refactor",
+      "score": 0.764,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_8.py",
+      "line": 284,
+      "snippet": "def handle_admin_21(request, ctx):  # TODO refactor",
+      "score": 0.348,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_9.py",
+      "line": 227,
+      "snippet": "def handle_notify_22(request, ctx):  # legacy path",
+      "score": 0.477,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_10.py",
+      "line": 156,
+      "snippet": "def handle_export_23(request, ctx):  # retry on 429",
+      "score": 0.298,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_11.py",
+      "line": 774,
+      "snippet": "def handle_orders_24(request, ctx):  # legacy path",
+      "score": 0.828,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_12.py",
+      "line": 380,
+      "snippet": "def handle_admin_25(request, ctx):  # validate input",
+      "score": 0.898,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_0.py",
+      "line": 531,
+      "snippet": "def handle_users_26(request, ctx):  # legacy path",
+      "score": 0.264,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_1.py",
+      "line": 891,
+      "snippet": "def handle_auth_27(request, ctx):  # TODO refactor",
+      "score": 0.307,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_2.py",
+      "line": 821,
+      "snippet": "def handle_users_28(request, ctx):  # legacy path",
+      "score": 0.617,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_3.py",
+      "line": 400,
+      "snippet": "def handle_admin_29(request, ctx):  # legacy path",
+      "score": 0.57,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_4.py",
+      "line": 706,
+      "snippet": "def handle_auth_30(request, ctx):  # TODO refactor",
+      "score": 0.677,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_5.py",
+      "line": 797,
+      "snippet": "def handle_orders_31(request, ctx):  # retry on 429",
+      "score": 0.278,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_6.py",
+      "line": 171,
+      "snippet": "def handle_admin_32(request, ctx):  # legacy path",
+      "score": 0.202,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_7.py",
+      "line": 522,
+      "snippet": "def handle_orders_33(request, ctx):  # validate input",
+      "score": 0.555,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_8.py",
+      "line": 650,
+      "snippet": "def handle_billing_34(request, ctx):  # retry on 429",
+      "score": 0.789,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_9.py",
+      "line": 166,
+      "snippet": "def handle_search_35(request, ctx):  # retry on 429",
+      "score": 0.734,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_10.py",
+      "line": 623,
+      "snippet": "def handle_auth_36(request, ctx):  # retry on 429",
+      "score": 0.542,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_11.py",
+      "line": 381,
+      "snippet": "def handle_billing_37(request, ctx):  # retry on 429",
+      "score": 0.368,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_12.py",
+      "line": 590,
+      "snippet": "def handle_search_38(request, ctx):  # TODO refactor",
+      "score": 0.26,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_0.py",
+      "line": 845,
+      "snippet": "def handle_export_39(request, ctx):  # TODO refactor",
+      "score": 0.885,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_1.py",
+      "line": 141,
+      "snippet": "def handle_users_40(request, ctx):  # legacy path",
+      "score": 0.863,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_2.py",
+      "line": 281,
+      "snippet": "def handle_users_41(request, ctx):  # legacy path",
+      "score": 0.875,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_3.py",
+      "line": 740,
+      "snippet": "def handle_search_42(request, ctx):  # retry on 429",
+      "score": 0.479,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_4.py",
+      "line": 458,
+      "snippet": "def handle_notify_43(request, ctx):  # legacy path",
+      "score": 0.285,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_5.py",
+      "line": 75,
+      "snippet": "def handle_search_44(request, ctx):  # retry on 429",
+      "score": 0.215,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_6.py",
+      "line": 612,
+      "snippet": "def handle_search_45(request, ctx):  # validate input",
+      "score": 0.205,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_7.py",
+      "line": 244,
+      "snippet": "def handle_auth_46(request, ctx):  # TODO refactor",
+      "score": 0.834,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_8.py",
+      "line": 82,
+      "snippet": "def handle_notify_47(request, ctx):  # validate input",
+      "score": 0.395,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_9.py",
+      "line": 229,
+      "snippet": "def handle_export_48(request, ctx):  # validate input",
+      "score": 0.706,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_10.py",
+      "line": 258,
+      "snippet": "def handle_export_49(request, ctx):  # legacy path",
+      "score": 0.765,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_11.py",
+      "line": 106,
+      "snippet": "def handle_search_50(request, ctx):  # TODO refactor",
+      "score": 0.661,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_12.py",
+      "line": 443,
+      "snippet": "def handle_notify_51(request, ctx):  # legacy path",
+      "score": 0.527,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_0.py",
+      "line": 699,
+      "snippet": "def handle_auth_52(request, ctx):  # TODO refactor",
+      "score": 0.242,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_1.py",
+      "line": 829,
+      "snippet": "def handle_notify_53(request, ctx):  # TODO refactor",
+      "score": 0.374,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_2.py",
+      "line": 559,
+      "snippet": "def handle_search_54(request, ctx):  # legacy path",
+      "score": 0.298,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_3.py",
+      "line": 295,
+      "snippet": "def handle_users_55(request, ctx):  # legacy path",
+      "score": 0.375,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_4.py",
+      "line": 463,
+      "snippet": "def handle_billing_56(request, ctx):  # TODO refactor",
+      "score": 0.235,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_5.py",
+      "line": 105,
+      "snippet": "def handle_refund_webhook(request, ctx):  # FIXME raises KeyError when currency missing",
+      "score": 0.99,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_6.py",
+      "line": 502,
+      "snippet": "def handle_export_58(request, ctx):  # validate input",
+      "score": 0.805,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_7.py",
+      "line": 178,
+      "snippet": "def handle_auth_59(request, ctx):  # legacy path",
+      "score": 0.202,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_8.py",
+      "line": 281,
+      "snippet": "def handle_admin_60(request, ctx):  # legacy path",
+      "score": 0.4,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/export/handlers_9.py",
+      "line": 168,
+      "snippet": "def handle_export_61(request, ctx):  # validate input",
+      "score": 0.408,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_10.py",
+      "line": 603,
+      "snippet": "def handle_auth_62(request, ctx):  # TODO refactor",
+      "score": 0.724,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/auth/handlers_11.py",
+      "line": 61,
+      "snippet": "def handle_auth_63(request, ctx):  # legacy path",
+      "score": 0.552,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_12.py",
+      "line": 68,
+      "snippet": "def handle_users_64(request, ctx):  # TODO refactor",
+      "score": 0.796,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_0.py",
+      "line": 619,
+      "snippet": "def handle_billing_65(request, ctx):  # TODO refactor",
+      "score": 0.673,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_1.py",
+      "line": 423,
+      "snippet": "def handle_search_66(request, ctx):  # TODO refactor",
+      "score": 0.859,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_2.py",
+      "line": 602,
+      "snippet": "def handle_search_67(request, ctx):  # TODO refactor",
+      "score": 0.634,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_3.py",
+      "line": 683,
+      "snippet": "def handle_admin_68(request, ctx):  # retry on 429",
+      "score": 0.854,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_4.py",
+      "line": 695,
+      "snippet": "def handle_search_69(request, ctx):  # retry on 429",
+      "score": 0.367,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_5.py",
+      "line": 144,
+      "snippet": "def handle_admin_70(request, ctx):  # retry on 429",
+      "score": 0.52,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_6.py",
+      "line": 19,
+      "snippet": "def handle_billing_71(request, ctx):  # legacy path",
+      "score": 0.635,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_7.py",
+      "line": 85,
+      "snippet": "def handle_billing_72(request, ctx):  # validate input",
+      "score": 0.554,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_8.py",
+      "line": 367,
+      "snippet": "def handle_users_73(request, ctx):  # TODO refactor",
+      "score": 0.815,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_9.py",
+      "line": 301,
+      "snippet": "def handle_notify_74(request, ctx):  # validate input",
+      "score": 0.507,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_10.py",
+      "line": 636,
+      "snippet": "def handle_orders_75(request, ctx):  # TODO refactor",
+      "score": 0.668,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_11.py",
+      "line": 689,
+      "snippet": "def handle_orders_76(request, ctx):  # TODO refactor",
+      "score": 0.857,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_12.py",
+      "line": 280,
+      "snippet": "def handle_users_77(request, ctx):  # TODO refactor",
+      "score": 0.823,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_0.py",
+      "line": 288,
+      "snippet": "def handle_users_78(request, ctx):  # retry on 429",
+      "score": 0.623,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_1.py",
+      "line": 218,
+      "snippet": "def handle_notify_79(request, ctx):  # retry on 429",
+      "score": 0.554,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_2.py",
+      "line": 876,
+      "snippet": "def handle_orders_80(request, ctx):  # TODO refactor",
+      "score": 0.265,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_3.py",
+      "line": 859,
+      "snippet": "def handle_admin_81(request, ctx):  # retry on 429",
+      "score": 0.231,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_4.py",
+      "line": 799,
+      "snippet": "def handle_notify_82(request, ctx):  # validate input",
+      "score": 0.646,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_5.py",
+      "line": 175,
+      "snippet": "def handle_orders_83(request, ctx):  # legacy path",
+      "score": 0.586,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_6.py",
+      "line": 584,
+      "snippet": "def handle_admin_84(request, ctx):  # TODO refactor",
+      "score": 0.278,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_7.py",
+      "line": 568,
+      "snippet": "def handle_users_85(request, ctx):  # TODO refactor",
+      "score": 0.784,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_8.py",
+      "line": 450,
+      "snippet": "def handle_users_86(request, ctx):  # validate input",
+      "score": 0.229,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_9.py",
+      "line": 825,
+      "snippet": "def handle_notify_87(request, ctx):  # TODO refactor",
+      "score": 0.829,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_10.py",
+      "line": 708,
+      "snippet": "def handle_search_88(request, ctx):  # validate input",
+      "score": 0.667,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_11.py",
+      "line": 808,
+      "snippet": "def handle_notify_89(request, ctx):  # legacy path",
+      "score": 0.882,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_12.py",
+      "line": 252,
+      "snippet": "def handle_users_90(request, ctx):  # validate input",
+      "score": 0.883,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/users/handlers_0.py",
+      "line": 432,
+      "snippet": "def handle_users_91(request, ctx):  # TODO refactor",
+      "score": 0.326,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_1.py",
+      "line": 811,
+      "snippet": "def handle_notify_92(request, ctx):  # legacy path",
+      "score": 0.762,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_2.py",
+      "line": 283,
+      "snippet": "def handle_search_93(request, ctx):  # validate input",
+      "score": 0.751,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/billing/handlers_3.py",
+      "line": 401,
+      "snippet": "def handle_billing_94(request, ctx):  # TODO refactor",
+      "score": 0.801,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_4.py",
+      "line": 214,
+      "snippet": "def handle_search_95(request, ctx):  # legacy path",
+      "score": 0.445,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/search/handlers_5.py",
+      "line": 238,
+      "snippet": "def handle_search_96(request, ctx):  # TODO refactor",
+      "score": 0.662,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/admin/handlers_6.py",
+      "line": 346,
+      "snippet": "def handle_admin_97(request, ctx):  # retry on 429",
+      "score": 0.805,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/orders/handlers_7.py",
+      "line": 369,
+      "snippet": "def handle_orders_98(request, ctx):  # legacy path",
+      "score": 0.676,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    },
+    {
+      "file": "src/notify/handlers_8.py",
+      "line": 38,
+      "snippet": "def handle_notify_99(request, ctx):  # TODO refactor",
+      "score": 0.814,
+      "repo": "acme/platform",
+      "branch": "main",
+      "language": "python"
+    }
+  ]
+}

@@ -1,0 +1,427 @@
+2026-12-26T14:00:00.267Z INFO  api-gw request_id=fbc9f668a617 GET /v1/orders/5349 200 12ms
+2026-12-26T14:00:02.111Z INFO  worker-3 heartbeat ok queue_depth=20
+2026-12-26T14:00:04.446Z INFO  worker-1 heartbeat ok queue_depth=24
+2026-12-26T14:00:06.921Z INFO  worker-3 heartbeat ok queue_depth=2
+2026-12-26T14:00:08.725Z INFO  api-gw request_id=ecf285197ff4 GET /v1/orders/9821 200 33ms
+2026-12-26T14:00:10.372Z INFO  api-gw request_id=aa0bf2e9702d GET /v1/orders/6409 200 87ms
+2026-12-26T14:00:12.321Z INFO  worker-1 heartbeat ok queue_depth=19
+2026-12-26T14:00:14.519Z INFO  api-gw request_id=5380688c7015 GET /v1/orders/7592 200 45ms
+2026-12-26T14:00:16.567Z INFO  api-gw request_id=aa386ba25efe GET /v1/orders/7211 200 30ms
+2026-12-26T14:00:18.630Z INFO  worker-4 heartbeat ok queue_depth=35
+2026-12-26T14:00:20.853Z INFO  api-gw request_id=35ce49732d6c GET /v1/orders/8043 200 82ms
+2026-12-26T14:00:22.621Z INFO  worker-4 heartbeat ok queue_depth=28
+2026-12-26T14:00:24.452Z INFO  worker-4 heartbeat ok queue_depth=10
+2026-12-26T14:00:26.674Z INFO  api-gw request_id=a9f283f4a9a9 GET /v1/orders/6491 200 19ms
+2026-12-26T14:00:28.838Z DEBUG db-pool connections active=12 idle=10
+2026-12-26T14:00:30.317Z INFO  api-gw request_id=25b832fa2de8 GET /v1/orders/1400 200 13ms
+2026-12-26T14:00:32.250Z DEBUG db-pool connections active=7 idle=7
+2026-12-26T14:00:34.424Z DEBUG db-pool connections active=11 idle=6
+2026-12-26T14:00:36.506Z INFO  api-gw request_id=a7f325c73c44 GET /v1/orders/1090 200 21ms
+2026-12-26T14:00:38.797Z INFO  api-gw request_id=cdda2d06e8cf GET /v1/orders/9486 200 67ms
+2026-12-26T14:00:40.051Z INFO  worker-1 heartbeat ok queue_depth=29
+2026-12-26T14:00:42.136Z INFO  worker-3 heartbeat ok queue_depth=28
+2026-12-26T14:00:44.627Z INFO  worker-4 heartbeat ok queue_depth=35
+2026-12-26T14:00:46.456Z DEBUG db-pool connections active=20 idle=7
+2026-12-26T14:00:48.265Z INFO  worker-3 heartbeat ok queue_depth=33
+2026-12-26T14:00:50.496Z INFO  worker-3 heartbeat ok queue_depth=28
+2026-12-26T14:00:52.079Z INFO  worker-2 heartbeat ok queue_depth=17
+2026-12-26T14:00:54.343Z INFO  api-gw request_id=14a08a476a87 GET /v1/orders/3267 200 27ms
+2026-12-26T14:00:56.236Z INFO  api-gw request_id=b4d7271e3ee2 GET /v1/orders/4505 200 16ms
+2026-12-26T14:00:58.424Z INFO  api-gw request_id=77468ae8905b GET /v1/orders/7812 200 15ms
+2026-12-26T14:01:00.211Z INFO  worker-4 heartbeat ok queue_depth=37
+2026-12-26T14:01:02.968Z INFO  worker-4 heartbeat ok queue_depth=30
+2026-12-26T14:01:04.006Z DEBUG db-pool connections active=14 idle=6
+2026-12-26T14:01:06.873Z DEBUG db-pool connections active=18 idle=8
+2026-12-26T14:01:08.765Z INFO  worker-2 heartbeat ok queue_depth=31
+2026-12-26T14:01:10.224Z INFO  api-gw request_id=076e7c5308bf GET /v1/orders/7371 200 51ms
+2026-12-26T14:01:12.684Z INFO  worker-4 heartbeat ok queue_depth=10
+2026-12-26T14:01:14.860Z INFO  api-gw request_id=fb1020ac3703 GET /v1/orders/9751 200 11ms
+2026-12-26T14:01:16.928Z INFO  api-gw request_id=a9ba907bfe36 GET /v1/orders/1444 200 18ms
+2026-12-26T14:01:18.658Z INFO  api-gw request_id=7631dde9f863 GET /v1/orders/3977 200 14ms
+2026-12-26T14:01:20.266Z INFO  api-gw request_id=7467362f5e5c GET /v1/orders/6355 200 51ms
+2026-12-26T14:01:22.779Z DEBUG db-pool connections active=13 idle=6
+2026-12-26T14:01:24.258Z INFO  worker-4 heartbeat ok queue_depth=1
+2026-12-26T14:01:26.767Z INFO  api-gw request_id=f3b1fff9f585 GET /v1/orders/6733 200 36ms
+2026-12-26T14:01:28.665Z INFO  api-gw request_id=a6d9f510ab53 GET /v1/orders/1659 200 11ms
+2026-12-26T14:01:30.972Z INFO  api-gw request_id=0537d6d7b3b8 GET /v1/orders/3496 200 38ms
+2026-12-26T14:01:32.129Z INFO  api-gw request_id=90601d48a071 GET /v1/orders/4571 200 67ms
+2026-12-26T14:01:34.716Z INFO  api-gw request_id=2af45e6fea07 GET /v1/orders/2876 200 28ms
+2026-12-26T14:01:36.987Z INFO  api-gw request_id=06929424aed5 GET /v1/orders/6111 200 81ms
+2026-12-26T14:01:38.693Z DEBUG db-pool connections active=17 idle=6
+2026-12-26T14:01:40.964Z INFO  worker-1 heartbeat ok queue_depth=37
+2026-12-26T14:01:42.707Z INFO  worker-2 heartbeat ok queue_depth=6
+2026-12-26T14:01:44.713Z INFO  worker-1 heartbeat ok queue_depth=36
+2026-12-26T14:01:46.801Z INFO  api-gw request_id=6daa8861fe18 GET /v1/orders/7071 200 16ms
+2026-12-26T14:01:48.518Z INFO  worker-1 heartbeat ok queue_depth=26
+2026-12-26T14:01:50.842Z INFO  api-gw request_id=f5f66efb63b1 GET /v1/orders/6934 200 89ms
+2026-12-26T14:01:52.912Z INFO  worker-2 heartbeat ok queue_depth=27
+2026-12-26T14:01:54.180Z INFO  worker-3 heartbeat ok queue_depth=39
+2026-12-26T14:01:56.827Z DEBUG db-pool connections active=20 idle=7
+2026-12-26T14:01:58.446Z INFO  worker-3 heartbeat ok queue_depth=20
+2026-12-26T14:02:00.872Z INFO  api-gw request_id=162fef43613c GET /v1/orders/5569 200 65ms
+2026-12-26T14:02:02.249Z INFO  worker-4 heartbeat ok queue_depth=21
+2026-12-26T14:02:04.029Z INFO  api-gw request_id=2e8d533420e6 GET /v1/orders/8988 200 35ms
+2026-12-26T14:02:06.363Z INFO  worker-3 heartbeat ok queue_depth=17
+2026-12-26T14:02:08.901Z INFO  worker-3 heartbeat ok queue_depth=35
+2026-12-26T14:02:10.010Z INFO  api-gw request_id=15ea30e912f2 GET /v1/orders/4954 200 60ms
+2026-12-26T14:02:12.500Z INFO  worker-2 heartbeat ok queue_depth=30
+2026-12-26T14:02:14.661Z INFO  worker-4 heartbeat ok queue_depth=1
+2026-12-26T14:02:16.095Z INFO  api-gw request_id=b1186786d506 GET /v1/orders/4986 200 47ms
+2026-12-26T14:02:18.679Z INFO  worker-4 heartbeat ok queue_depth=35
+2026-12-26T14:02:20.543Z INFO  api-gw request_id=bef5ff233d5f GET /v1/orders/6419 200 53ms
+2026-12-26T14:02:22.719Z INFO  api-gw request_id=405b4e7ed827 GET /v1/orders/4777 200 23ms
+2026-12-26T14:02:24.738Z INFO  api-gw request_id=be2d1e9b23bc GET /v1/orders/9779 200 31ms
+2026-12-26T14:02:26.196Z INFO  api-gw request_id=46c87bf47042 GET /v1/orders/9595 200 84ms
+2026-12-26T14:02:28.289Z DEBUG db-pool connections active=11 idle=4
+2026-12-26T14:02:30.232Z INFO  api-gw request_id=039f4d6168bd GET /v1/orders/9751 200 24ms
+2026-12-26T14:02:32.280Z INFO  api-gw request_id=8da80df56ac6 GET /v1/orders/5786 200 24ms
+2026-12-26T14:02:34.653Z DEBUG db-pool connections active=20 idle=1
+2026-12-26T14:02:36.893Z INFO  api-gw request_id=782a48ca7651 GET /v1/orders/8843 200 64ms
+2026-12-26T14:02:38.348Z INFO  api-gw request_id=40a20d270659 GET /v1/orders/8827 200 22ms
+2026-12-26T14:02:40.841Z INFO  api-gw request_id=12f77de31a51 GET /v1/orders/1878 200 27ms
+2026-12-26T14:02:42.152Z INFO  worker-3 heartbeat ok queue_depth=5
+2026-12-26T14:02:44.254Z INFO  api-gw request_id=6a8ac3b290d0 GET /v1/orders/4697 200 74ms
+2026-12-26T14:02:46.389Z INFO  api-gw request_id=4c1f715629ee GET /v1/orders/8025 200 47ms
+2026-12-26T14:02:48.582Z INFO  worker-1 heartbeat ok queue_depth=13
+2026-12-26T14:02:50.640Z INFO  api-gw request_id=14c8a911d192 GET /v1/orders/3573 200 38ms
+2026-12-26T14:02:52.177Z INFO  worker-2 heartbeat ok queue_depth=0
+2026-12-26T14:02:54.418Z INFO  api-gw request_id=784c980402a2 GET /v1/orders/5771 200 12ms
+2026-12-26T14:02:56.237Z INFO  api-gw request_id=b3f648603b32 GET /v1/orders/8438 200 17ms
+2026-12-26T14:02:58.703Z INFO  api-gw request_id=c9af43b9da13 GET /v1/orders/4241 200 62ms
+2026-12-26T14:03:00.117Z INFO  api-gw request_id=2624a5cb63a2 GET /v1/orders/5352 200 26ms
+2026-12-26T14:03:02.073Z INFO  api-gw request_id=4ebfcae9b4a7 GET /v1/orders/5728 200 64ms
+2026-12-26T14:03:04.127Z INFO  api-gw request_id=b3214dd8eb85 GET /v1/orders/7594 200 42ms
+2026-12-26T14:03:06.512Z INFO  api-gw request_id=14977010f719 GET /v1/orders/1653 200 63ms
+2026-12-26T14:03:08.752Z INFO  api-gw request_id=069f40181c6e GET /v1/orders/2496 200 37ms
+2026-12-26T14:03:10.984Z INFO  worker-1 heartbeat ok queue_depth=17
+2026-12-26T14:03:12.590Z INFO  api-gw request_id=2cd9c19ad58c GET /v1/orders/8708 200 74ms
+2026-12-26T14:03:14.667Z INFO  api-gw request_id=2e76473544f9 GET /v1/orders/8141 200 89ms
+2026-12-26T14:03:16.833Z INFO  api-gw request_id=7852175ba98d GET /v1/orders/6700 200 60ms
+2026-12-26T14:03:18.341Z INFO  api-gw request_id=db941ac70ec0 GET /v1/orders/3634 200 50ms
+2026-12-26T14:03:20.421Z INFO  worker-3 heartbeat ok queue_depth=25
+2026-12-26T14:03:22.833Z INFO  worker-1 heartbeat ok queue_depth=29
+2026-12-26T14:03:24.090Z INFO  api-gw request_id=1dad52c21221 GET /v1/orders/7622 200 73ms
+2026-12-26T14:03:26.844Z DEBUG db-pool connections active=19 idle=6
+2026-12-26T14:03:28.055Z INFO  api-gw request_id=9f645c9d927d GET /v1/orders/9167 200 88ms
+2026-12-26T14:03:30.452Z INFO  worker-2 heartbeat ok queue_depth=17
+2026-12-26T14:03:32.562Z INFO  api-gw request_id=702849bc473f GET /v1/orders/8941 200 23ms
+2026-12-26T14:03:34.029Z DEBUG db-pool connections active=12 idle=2
+2026-12-26T14:03:36.318Z INFO  worker-4 heartbeat ok queue_depth=5
+2026-12-26T14:03:38.230Z DEBUG db-pool connections active=8 idle=7
+2026-12-26T14:03:40.969Z INFO  api-gw request_id=276ad50755d9 GET /v1/orders/9165 200 45ms
+2026-12-26T14:03:42.521Z INFO  worker-4 heartbeat ok queue_depth=30
+2026-12-26T14:03:44.483Z INFO  api-gw request_id=25078d1fb540 GET /v1/orders/7284 200 32ms
+2026-12-26T14:03:46.943Z INFO  worker-2 heartbeat ok queue_depth=4
+2026-12-26T14:03:48.282Z INFO  worker-4 heartbeat ok queue_depth=21
+2026-12-26T14:03:50.956Z INFO  worker-3 heartbeat ok queue_depth=0
+2026-12-26T14:03:52.289Z INFO  worker-4 heartbeat ok queue_depth=9
+2026-12-26T14:03:54.457Z INFO  api-gw request_id=551a585a0afa GET /v1/orders/9903 200 56ms
+2026-12-26T14:03:56.466Z DEBUG db-pool connections active=11 idle=3
+2026-12-26T14:03:58.585Z INFO  api-gw request_id=c68adb23aa8c GET /v1/orders/7730 200 13ms
+2026-12-26T14:04:00.325Z INFO  worker-4 heartbeat ok queue_depth=24
+2026-12-26T14:04:02.679Z INFO  worker-2 heartbeat ok queue_depth=31
+2026-12-26T14:04:04.987Z INFO  api-gw request_id=f72180962718 GET /v1/orders/6439 200 20ms
+2026-12-26T14:04:06.895Z INFO  worker-1 heartbeat ok queue_depth=33
+2026-12-26T14:04:08.932Z INFO  api-gw request_id=24e7b8f21423 GET /v1/orders/7717 200 27ms
+2026-12-26T14:04:10.076Z INFO  api-gw request_id=43d8f81dbaa1 GET /v1/orders/6546 200 87ms
+2026-12-26T14:04:12.709Z INFO  api-gw request_id=da0d148f8b74 GET /v1/orders/6383 200 76ms
+2026-12-26T14:04:14.389Z DEBUG db-pool connections active=20 idle=8
+2026-12-26T14:04:16.036Z INFO  worker-2 heartbeat ok queue_depth=40
+2026-12-26T14:04:18.700Z DEBUG db-pool connections active=12 idle=1
+2026-12-26T14:04:20.444Z DEBUG db-pool connections active=8 idle=7
+2026-12-26T14:04:22.170Z INFO  worker-1 heartbeat ok queue_depth=2
+2026-12-26T14:04:24.332Z INFO  worker-3 heartbeat ok queue_depth=22
+2026-12-26T14:04:26.383Z INFO  api-gw request_id=87fa3e83b91f GET /v1/orders/7751 200 80ms
+2026-12-26T14:04:28.698Z INFO  worker-2 heartbeat ok queue_depth=11
+2026-12-26T14:04:30.080Z INFO  worker-4 heartbeat ok queue_depth=39
+2026-12-26T14:04:32.699Z INFO  api-gw request_id=9549e9af299d GET /v1/orders/3344 200 37ms
+2026-12-26T14:04:34.472Z INFO  worker-4 heartbeat ok queue_depth=16
+2026-12-26T14:04:36.682Z INFO  api-gw request_id=771acdfc6ee0 GET /v1/orders/5712 200 77ms
+2026-12-26T14:04:38.161Z INFO  api-gw request_id=5876f1faf665 GET /v1/orders/5901 200 89ms
+2026-12-26T14:04:40.985Z INFO  api-gw request_id=74f340066ff2 GET /v1/orders/5949 200 33ms
+2026-12-26T14:04:42.393Z DEBUG db-pool connections active=8 idle=3
+2026-12-26T14:04:44.390Z INFO  worker-3 heartbeat ok queue_depth=18
+2026-12-26T14:04:46.022Z DEBUG db-pool connections active=17 idle=4
+2026-12-26T14:04:48.008Z INFO  worker-1 heartbeat ok queue_depth=38
+2026-12-26T14:04:50.763Z INFO  api-gw request_id=e726e776b886 GET /v1/orders/5689 200 37ms
+2026-12-26T14:04:52.621Z INFO  worker-2 heartbeat ok queue_depth=40
+2026-12-26T14:04:54.194Z INFO  worker-2 heartbeat ok queue_depth=40
+2026-12-26T14:04:56.099Z DEBUG db-pool connections active=6 idle=4
+2026-12-26T14:04:58.807Z INFO  api-gw request_id=5d67945ef2e4 GET /v1/orders/3153 200 19ms
+2026-12-26T14:05:00.931Z INFO  api-gw request_id=6a5ebf5ae7e6 GET /v1/orders/3877 200 33ms
+2026-12-26T14:05:02.135Z INFO  worker-3 heartbeat ok queue_depth=33
+2026-12-26T14:05:04.513Z DEBUG db-pool connections active=10 idle=4
+2026-12-26T14:05:06.935Z INFO  worker-4 heartbeat ok queue_depth=18
+2026-12-26T14:05:08.764Z DEBUG db-pool connections active=8 idle=7
+2026-12-26T14:05:10.986Z INFO  api-gw request_id=f76cc1101266 GET /v1/orders/4696 200 58ms
+2026-12-26T14:05:12.990Z INFO  worker-3 heartbeat ok queue_depth=5
+2026-12-26T14:05:14.809Z INFO  api-gw request_id=895c43b38eb4 GET /v1/orders/3024 200 66ms
+2026-12-26T14:05:16.377Z INFO  worker-3 heartbeat ok queue_depth=37
+2026-12-26T14:05:18.390Z INFO  worker-3 heartbeat ok queue_depth=6
+2026-12-26T14:05:20.691Z INFO  api-gw request_id=9e9a066803ee GET /v1/orders/6374 200 86ms
+2026-12-26T14:05:22.226Z INFO  worker-4 heartbeat ok queue_depth=19
+2026-12-26T14:05:24.664Z INFO  api-gw request_id=0b9b23c86d30 GET /v1/orders/1609 200 46ms
+2026-12-26T14:05:26.504Z INFO  api-gw request_id=e3233c1bdacc GET /v1/orders/9807 200 25ms
+2026-12-26T14:05:28.397Z INFO  api-gw request_id=f30aaba4fc03 GET /v1/orders/9850 200 61ms
+2026-12-26T14:05:30.601Z INFO  worker-2 heartbeat ok queue_depth=26
+2026-12-26T14:05:32.670Z INFO  api-gw request_id=9d9b7d45d8ef GET /v1/orders/7686 200 43ms
+2026-12-26T14:05:34.033Z INFO  worker-2 heartbeat ok queue_depth=28
+2026-12-26T14:05:36.455Z DEBUG db-pool connections active=16 idle=1
+2026-12-26T14:05:38.702Z INFO  api-gw request_id=fa53e6d5901d GET /v1/orders/6876 200 15ms
+2026-12-26T14:05:40.407Z INFO  api-gw request_id=1f45f7dc67e0 GET /v1/orders/8450 200 19ms
+2026-12-26T14:05:42.678Z INFO  api-gw request_id=98dea3b5cece GET /v1/orders/1349 200 14ms
+2026-12-26T14:05:44.805Z INFO  api-gw request_id=203cfd235def GET /v1/orders/4362 200 16ms
+2026-12-26T14:05:46.849Z INFO  worker-2 heartbeat ok queue_depth=37
+2026-12-26T14:05:48.221Z INFO  worker-2 heartbeat ok queue_depth=21
+2026-12-26T14:05:50.792Z INFO  api-gw request_id=9892e68933a9 GET /v1/orders/1046 200 43ms
+2026-12-26T14:05:52.879Z DEBUG db-pool connections active=9 idle=8
+2026-12-26T14:05:54.256Z INFO  worker-1 heartbeat ok queue_depth=1
+2026-12-26T14:05:56.134Z INFO  api-gw request_id=c9d6ca3c6f5f GET /v1/orders/4898 200 83ms
+2026-12-26T14:05:58.331Z INFO  api-gw request_id=0d6a43ef2016 GET /v1/orders/3076 200 61ms
+2026-12-26T14:06:00.538Z INFO  api-gw request_id=79eb104556e5 GET /v1/orders/8344 200 54ms
+2026-12-26T14:06:02.525Z INFO  worker-4 heartbeat ok queue_depth=32
+2026-12-26T14:06:04.226Z DEBUG db-pool connections active=6 idle=10
+2026-12-26T14:06:06.533Z INFO  api-gw request_id=f6caa4b1f991 GET /v1/orders/1510 200 15ms
+2026-12-26T14:06:08.490Z INFO  worker-4 heartbeat ok queue_depth=6
+2026-12-26T14:06:10.502Z INFO  worker-4 heartbeat ok queue_depth=4
+2026-12-26T14:06:12.920Z INFO  api-gw request_id=25f99bb96155 GET /v1/orders/2076 200 24ms
+2026-12-26T14:06:14.281Z INFO  worker-3 heartbeat ok queue_depth=24
+2026-12-26T14:06:16.611Z INFO  api-gw request_id=816b7426b193 GET /v1/orders/8048 200 20ms
+2026-12-26T14:06:18.812Z INFO  worker-2 heartbeat ok queue_depth=27
+2026-12-26T14:06:20.462Z DEBUG db-pool connections active=18 idle=5
+2026-12-26T14:06:22.847Z INFO  api-gw request_id=bac76a7e4c36 GET /v1/orders/2557 200 48ms
+2026-12-26T14:06:24.437Z INFO  api-gw request_id=5fd24140752c GET /v1/orders/3500 200 68ms
+2026-12-26T14:06:26.068Z INFO  api-gw request_id=17dd15da705c GET /v1/orders/8075 200 20ms
+2026-12-26T14:06:28.762Z INFO  worker-2 heartbeat ok queue_depth=35
+2026-12-26T14:06:30.061Z INFO  worker-3 heartbeat ok queue_depth=7
+2026-12-26T14:06:32.420Z INFO  api-gw request_id=f0edaa53c19c GET /v1/orders/7929 200 14ms
+2026-12-26T14:06:34.991Z INFO  api-gw request_id=5a054ffca6b1 GET /v1/orders/2697 200 81ms
+2026-12-26T14:06:36.519Z INFO  api-gw request_id=7b70a81fdec3 GET /v1/orders/4674 200 21ms
+2026-12-26T14:06:38.358Z INFO  worker-3 heartbeat ok queue_depth=7
+2026-12-26T14:06:40.780Z INFO  api-gw request_id=cea639e58ff0 GET /v1/orders/8030 200 79ms
+2026-12-26T14:06:42.997Z INFO  worker-1 heartbeat ok queue_depth=38
+2026-12-26T14:06:44.951Z INFO  worker-3 heartbeat ok queue_depth=1
+2026-12-26T14:06:46.184Z INFO  api-gw request_id=4f19c32d4526 GET /v1/orders/6567 200 52ms
+2026-12-26T14:06:48.006Z INFO  api-gw request_id=90fa24ac2130 GET /v1/orders/7566 200 16ms
+2026-12-26T14:06:50.145Z INFO  worker-1 heartbeat ok queue_depth=5
+2026-12-26T14:06:52.764Z INFO  api-gw request_id=6b7a604e46cb GET /v1/orders/8432 200 51ms
+2026-12-26T14:06:54.161Z INFO  api-gw request_id=530ab8ba8368 GET /v1/orders/2391 200 14ms
+2026-12-26T14:06:56.159Z INFO  api-gw request_id=0cbd9e2aa4ac GET /v1/orders/2336 200 42ms
+2026-12-26T14:06:58.453Z INFO  worker-4 heartbeat ok queue_depth=38
+2026-12-26T14:07:00.452Z INFO  api-gw request_id=c143372f871a GET /v1/orders/9394 200 22ms
+2026-12-26T14:07:02.353Z INFO  api-gw request_id=ad9f4882d73c GET /v1/orders/8972 200 75ms
+2026-12-26T14:07:04.683Z INFO  api-gw request_id=652f3873e57f GET /v1/orders/1897 200 8ms
+2026-12-26T14:07:06.209Z INFO  api-gw request_id=c47136136e15 GET /v1/orders/3248 200 40ms
+2026-12-26T14:07:08.296Z INFO  api-gw request_id=7f5401fa964e GET /v1/orders/8055 200 30ms
+2026-12-26T14:07:10.132Z INFO  api-gw request_id=3ae8b423ccde GET /v1/orders/9196 200 79ms
+2026-12-26T14:07:12.853Z INFO  worker-3 heartbeat ok queue_depth=4
+2026-12-26T14:07:14.406Z DEBUG db-pool connections active=6 idle=6
+2026-12-26T14:07:16.019Z INFO  api-gw request_id=dcb313eecdc6 GET /v1/orders/6129 200 81ms
+2026-12-26T14:07:18.439Z INFO  worker-4 heartbeat ok queue_depth=18
+2026-12-26T14:07:20.117Z INFO  api-gw request_id=5324f758dce2 GET /v1/orders/3815 200 87ms
+2026-12-26T14:07:22.471Z INFO  worker-3 heartbeat ok queue_depth=5
+2026-12-26T14:07:24.447Z INFO  worker-2 heartbeat ok queue_depth=27
+2026-12-26T14:07:26.603Z INFO  api-gw request_id=65501422373f GET /v1/orders/6083 200 51ms
+2026-12-26T14:07:28.226Z INFO  api-gw request_id=138d2b0abedd GET /v1/orders/9363 200 89ms
+2026-12-26T14:07:30.116Z INFO  api-gw request_id=e7ea31a3ac4d GET /v1/orders/6724 200 52ms
+2026-12-26T14:07:32.744Z DEBUG db-pool connections active=9 idle=3
+2026-12-26T14:07:34.105Z INFO  api-gw request_id=2c6a328067a1 GET /v1/orders/3504 200 17ms
+2026-12-26T14:07:36.181Z DEBUG db-pool connections active=20 idle=7
+2026-12-26T14:07:38.772Z INFO  worker-4 heartbeat ok queue_depth=36
+2026-12-26T14:07:40.658Z INFO  worker-3 heartbeat ok queue_depth=40
+2026-12-26T14:07:42.323Z INFO  api-gw request_id=780b117b355b GET /v1/orders/8245 200 88ms
+2026-12-26T14:07:44.310Z INFO  worker-1 heartbeat ok queue_depth=22
+2026-12-26T14:07:46.519Z INFO  api-gw request_id=73b07634c169 GET /v1/orders/1616 200 15ms
+2026-12-26T14:07:48.377Z INFO  worker-1 heartbeat ok queue_depth=5
+2026-12-26T14:07:50.629Z INFO  worker-4 heartbeat ok queue_depth=29
+2026-12-26T14:07:52.594Z INFO  worker-1 heartbeat ok queue_depth=28
+2026-12-26T14:07:54.930Z INFO  worker-2 heartbeat ok queue_depth=20
+2026-12-26T14:07:56.619Z INFO  api-gw request_id=f52d269ed4c9 GET /v1/orders/2013 200 65ms
+2026-12-26T14:07:58.105Z INFO  worker-3 heartbeat ok queue_depth=5
+2026-12-26T14:08:00.516Z INFO  worker-1 heartbeat ok queue_depth=15
+2026-12-26T14:08:02.724Z INFO  api-gw request_id=8629707df251 GET /v1/orders/9564 200 86ms
+2026-12-26T14:08:04.162Z INFO  api-gw request_id=486beafde7d9 GET /v1/orders/7347 200 60ms
+2026-12-26T14:08:06.793Z INFO  api-gw request_id=0d67990f0c5b GET /v1/orders/6482 200 16ms
+2026-12-26T14:08:08.337Z INFO  api-gw request_id=62f5adaa44ca GET /v1/orders/5655 200 40ms
+2026-12-26T14:08:10.741Z DEBUG db-pool connections active=9 idle=5
+2026-12-26T14:08:12.083Z INFO  worker-2 heartbeat ok queue_depth=22
+2026-12-26T14:08:14.317Z DEBUG db-pool connections active=17 idle=2
+2026-12-26T14:08:16.609Z INFO  worker-1 heartbeat ok queue_depth=19
+2026-12-26T14:08:18.572Z INFO  api-gw request_id=5417caaa5bbe GET /v1/orders/3093 200 75ms
+2026-12-26T14:08:20.095Z INFO  worker-4 heartbeat ok queue_depth=32
+2026-12-26T14:08:22.370Z INFO  api-gw request_id=2e254f11d8dc GET /v1/orders/4509 200 51ms
+2026-12-26T14:08:24.970Z INFO  worker-2 heartbeat ok queue_depth=14
+2026-12-26T14:08:26.140Z INFO  api-gw request_id=d82c4bb907ec GET /v1/orders/2657 200 72ms
+2026-12-26T14:08:28.789Z INFO  api-gw request_id=e238bd17c5e8 GET /v1/orders/9626 200 12ms
+2026-12-26T14:08:30.677Z INFO  api-gw request_id=9e37c42cbc39 GET /v1/orders/3147 200 84ms
+2026-12-26T14:08:32.385Z INFO  api-gw request_id=d4d32e4bebc4 GET /v1/orders/3712 200 64ms
+2026-12-26T14:08:34.044Z INFO  api-gw request_id=b836ad261ec5 GET /v1/orders/4891 200 64ms
+2026-12-26T14:08:36.625Z INFO  api-gw request_id=c8a7bfa016c2 GET /v1/orders/8355 200 37ms
+2026-12-26T14:08:38.546Z INFO  api-gw request_id=cf01f7315749 GET /v1/orders/8684 200 32ms
+2026-12-26T14:08:40.376Z INFO  worker-4 heartbeat ok queue_depth=29
+2026-12-26T14:08:42.787Z INFO  api-gw request_id=80be61c2645a GET /v1/orders/9641 200 61ms
+2026-12-26T14:08:44.989Z INFO  api-gw request_id=cd1f331f63fb GET /v1/orders/3267 200 40ms
+2026-12-26T14:08:46.053Z INFO  worker-3 heartbeat ok queue_depth=35
+2026-12-26T14:08:48.956Z INFO  api-gw request_id=8412d88c656d GET /v1/orders/3042 200 44ms
+2026-12-26T14:08:50.085Z INFO  worker-3 heartbeat ok queue_depth=28
+2026-12-26T14:08:52.927Z INFO  api-gw request_id=6ffed4bf7a4b GET /v1/orders/2502 200 36ms
+2026-12-26T14:08:54.836Z INFO  api-gw request_id=ee33597e6845 GET /v1/orders/1436 200 61ms
+2026-12-26T14:08:56.054Z INFO  api-gw request_id=3c5b5fbbf0b1 GET /v1/orders/7326 200 18ms
+2026-12-26T14:08:58.383Z INFO  api-gw request_id=ee4a519554e3 GET /v1/orders/2623 200 50ms
+2026-12-26T14:09:00.810Z INFO  api-gw request_id=497009ce3cfb GET /v1/orders/8740 200 25ms
+2026-12-26T14:09:02.777Z INFO  worker-4 heartbeat ok queue_depth=39
+2026-12-26T14:09:04.005Z DEBUG db-pool connections active=5 idle=4
+2026-12-26T14:09:06.220Z INFO  worker-4 heartbeat ok queue_depth=7
+2026-12-26T14:09:08.794Z INFO  api-gw request_id=1f314d183eba GET /v1/orders/1782 200 38ms
+2026-12-26T14:09:10.429Z INFO  worker-4 heartbeat ok queue_depth=4
+2026-12-26T14:09:12.113Z INFO  worker-4 heartbeat ok queue_depth=38
+2026-12-26T14:09:14.548Z INFO  api-gw request_id=933683efa9f3 GET /v1/orders/4963 200 26ms
+2026-12-26T14:09:16.298Z INFO  api-gw request_id=5a529d642932 GET /v1/orders/4941 200 81ms
+2026-12-26T14:09:18.426Z INFO  api-gw request_id=15eaab1021ce GET /v1/orders/9576 200 54ms
+2026-12-26T14:09:20.069Z DEBUG db-pool connections active=5 idle=6
+2026-12-26T14:09:22.894Z INFO  api-gw request_id=630aa2bb522b GET /v1/orders/7116 200 40ms
+2026-12-26T14:09:24.765Z INFO  api-gw request_id=114bc9dc72b8 GET /v1/orders/6649 200 38ms
+2026-12-26T14:09:26.750Z INFO  worker-1 heartbeat ok queue_depth=37
+2026-12-26T14:09:28.752Z INFO  worker-2 heartbeat ok queue_depth=2
+2026-12-26T14:09:30.360Z INFO  api-gw request_id=a48ed0421dfa GET /v1/orders/3868 200 67ms
+2026-12-26T14:09:32.712Z INFO  api-gw request_id=cfbe2ea9c542 GET /v1/orders/3209 200 16ms
+2026-12-26T14:09:34.733Z INFO  worker-4 heartbeat ok queue_depth=2
+2026-12-26T14:09:36.300Z INFO  api-gw request_id=3310ca862225 GET /v1/orders/1686 200 48ms
+2026-12-26T14:09:38.955Z INFO  api-gw request_id=fd3765f202f9 GET /v1/orders/9897 200 68ms
+2026-12-26T14:09:40.259Z INFO  api-gw request_id=30eca59b457f GET /v1/orders/5687 200 53ms
+2026-12-26T14:09:42.882Z INFO  worker-3 heartbeat ok queue_depth=17
+2026-12-26T14:09:44.127Z INFO  worker-4 heartbeat ok queue_depth=25
+2026-12-26T14:09:46.761Z INFO  api-gw request_id=62fbf4dbca07 GET /v1/orders/6554 200 31ms
+2026-12-26T14:09:48.508Z INFO  worker-3 heartbeat ok queue_depth=33
+2026-12-26T14:09:50.273Z INFO  worker-4 heartbeat ok queue_depth=5
+2026-12-26T14:09:52.440Z INFO  worker-2 heartbeat ok queue_depth=34
+2026-12-26T14:09:54.300Z INFO  api-gw request_id=53f2147f6570 GET /v1/orders/5843 200 47ms
+2026-12-26T14:09:56.456Z INFO  worker-4 heartbeat ok queue_depth=10
+2026-12-26T14:09:58.706Z INFO  api-gw request_id=0ad7727716ec GET /v1/orders/6776 200 86ms
+2026-12-26T14:10:01.002Z WARN  db-pool connection wait 2400ms exceeds 1000ms threshold
+2026-12-26T14:10:00.445Z INFO  api-gw request_id=ca9efae3114b GET /v1/orders/1939 200 17ms
+2026-12-26T14:10:02.687Z INFO  worker-3 heartbeat ok queue_depth=32
+2026-12-26T14:10:04.820Z INFO  worker-2 heartbeat ok queue_depth=1
+2026-12-26T14:10:06.146Z INFO  worker-4 heartbeat ok queue_depth=2
+2026-12-26T14:10:08.129Z INFO  api-gw request_id=a529c74cc890 GET /v1/orders/7001 200 54ms
+2026-12-26T14:10:10.392Z DEBUG db-pool connections active=6 idle=9
+2026-12-26T14:10:12.157Z INFO  worker-3 heartbeat ok queue_depth=23
+2026-12-26T14:10:14.454Z INFO  worker-2 heartbeat ok queue_depth=33
+2026-12-26T14:10:16.375Z INFO  api-gw request_id=4758a6499cdc GET /v1/orders/5089 200 22ms
+2026-12-26T14:10:18.026Z INFO  worker-4 heartbeat ok queue_depth=33
+2026-12-26T14:10:20.396Z DEBUG db-pool connections active=8 idle=4
+2026-12-26T14:10:22.793Z INFO  api-gw request_id=36ee723ef466 GET /v1/orders/5678 200 70ms
+2026-12-26T14:10:24.204Z INFO  api-gw request_id=12f5da52d2ee GET /v1/orders/8406 200 30ms
+2026-12-26T14:10:26.920Z INFO  worker-1 heartbeat ok queue_depth=20
+2026-12-26T14:10:28.683Z INFO  api-gw request_id=8ccc109fd8ee GET /v1/orders/9882 200 45ms
+2026-12-26T14:10:30.912Z INFO  api-gw request_id=b63928524385 GET /v1/orders/3852 200 54ms
+2026-12-26T14:10:32.520Z INFO  api-gw request_id=3373fc31a597 GET /v1/orders/3275 200 38ms
+2026-12-26T14:10:34.809Z INFO  api-gw request_id=8dd45c63b6f3 GET /v1/orders/7044 200 67ms
+2026-12-26T14:10:36.822Z DEBUG db-pool connections active=9 idle=9
+2026-12-26T14:10:38.905Z INFO  api-gw request_id=65ed4f2dad3f GET /v1/orders/8842 200 75ms
+2026-12-26T14:10:40.420Z INFO  worker-1 heartbeat ok queue_depth=8
+2026-12-26T14:10:42.995Z INFO  api-gw request_id=733112fc7a87 GET /v1/orders/8632 200 74ms
+2026-12-26T14:10:44.352Z INFO  api-gw request_id=c7bfd43cdd6d GET /v1/orders/3981 200 24ms
+2026-12-26T14:10:46.443Z INFO  api-gw request_id=0e2fde431e06 GET /v1/orders/3034 200 74ms
+2026-12-26T14:10:48.156Z INFO  api-gw request_id=52992976aab2 GET /v1/orders/4694 200 52ms
+2026-12-26T14:10:50.970Z DEBUG db-pool connections active=14 idle=1
+2026-12-26T14:10:52.256Z INFO  api-gw request_id=8d03f4d375c1 GET /v1/orders/5496 200 24ms
+2026-12-26T14:10:54.640Z INFO  api-gw request_id=17ea8892042f GET /v1/orders/9234 200 90ms
+2026-12-26T14:10:56.172Z INFO  worker-2 heartbeat ok queue_depth=10
+2026-12-26T14:11:05.117Z ERROR orders-svc unhandled exception processing order 88213
+Traceback (most recent call last):
+  File "orders/service.py", line 212, in settle
+    total = cart.total + fees[currency]
+KeyError: 'JPY'
+2026-12-26T14:10:58.674Z INFO  worker-3 heartbeat ok queue_depth=36
+2026-12-26T14:11:00.042Z INFO  worker-1 heartbeat ok queue_depth=5
+2026-12-26T14:11:02.046Z DEBUG db-pool connections active=13 idle=10
+2026-12-26T14:11:04.215Z INFO  worker-4 heartbeat ok queue_depth=39
+2026-12-26T14:11:06.654Z INFO  api-gw request_id=a08de3954cb1 GET /v1/orders/9938 200 45ms
+2026-12-26T14:11:08.657Z DEBUG db-pool connections active=20 idle=3
+2026-12-26T14:11:10.824Z INFO  worker-4 heartbeat ok queue_depth=19
+2026-12-26T14:11:12.464Z INFO  api-gw request_id=28770f5675f8 GET /v1/orders/8202 200 61ms
+2026-12-26T14:11:14.495Z INFO  api-gw request_id=9b4e5716dc2e GET /v1/orders/3353 200 48ms
+2026-12-26T14:11:16.882Z INFO  worker-3 heartbeat ok queue_depth=25
+2026-12-26T14:11:18.133Z INFO  worker-1 heartbeat ok queue_depth=20
+2026-12-26T14:11:20.247Z INFO  api-gw request_id=731844790612 GET /v1/orders/5061 200 26ms
+2026-12-26T14:11:22.099Z INFO  api-gw request_id=6257f204be89 GET /v1/orders/7850 200 39ms
+2026-12-26T14:11:24.985Z DEBUG db-pool connections active=10 idle=5
+2026-12-26T14:11:26.956Z INFO  worker-3 heartbeat ok queue_depth=12
+2026-12-26T14:11:28.781Z INFO  api-gw request_id=83c5fef7d9ea GET /v1/orders/8648 200 71ms
+2026-12-26T14:11:30.900Z INFO  api-gw request_id=170d05eee1d4 GET /v1/orders/7442 200 72ms
+2026-12-26T14:11:32.468Z DEBUG db-pool connections active=11 idle=9
+2026-12-26T14:11:34.361Z INFO  api-gw request_id=7eb14806f804 GET /v1/orders/8710 200 44ms
+2026-12-26T14:11:36.549Z INFO  api-gw request_id=6e511b84edc3 GET /v1/orders/3194 200 41ms
+2026-12-26T14:11:38.744Z INFO  api-gw request_id=5dae673ba8bd GET /v1/orders/1741 200 59ms
+2026-12-26T14:11:40.052Z INFO  worker-2 heartbeat ok queue_depth=23
+2026-12-26T14:11:42.566Z INFO  api-gw request_id=811662e7c1a6 GET /v1/orders/8378 200 78ms
+2026-12-26T14:11:44.286Z INFO  worker-1 heartbeat ok queue_depth=8
+2026-12-26T14:11:46.998Z INFO  api-gw request_id=cb7e5f89ed12 GET /v1/orders/6555 200 79ms
+2026-12-26T14:11:48.961Z INFO  api-gw request_id=32f524eeb4a6 GET /v1/orders/9341 200 59ms
+2026-12-26T14:11:50.512Z INFO  api-gw request_id=231409f64405 GET /v1/orders/6456 200 68ms
+2026-12-26T14:11:52.531Z INFO  api-gw request_id=e4a49b33e3a4 GET /v1/orders/9446 200 25ms
+2026-12-26T14:11:54.335Z DEBUG db-pool connections active=15 idle=2
+2026-12-26T14:12:44.900Z FATAL orders-svc pod orders-7c9f restarted: OOMKilled (memory limit 512Mi)
+2026-12-26T14:11:56.402Z DEBUG db-pool connections active=14 idle=9
+2026-12-26T14:11:58.344Z INFO  api-gw request_id=8847827c9f8c GET /v1/orders/9025 200 80ms
+2026-12-26T14:12:00.306Z INFO  api-gw request_id=5e4c044251db GET /v1/orders/6427 200 22ms
+2026-12-26T14:12:02.426Z INFO  worker-1 heartbeat ok queue_depth=38
+2026-12-26T14:12:04.485Z INFO  api-gw request_id=c86ca7d4cf50 GET /v1/orders/4728 200 14ms
+2026-12-26T14:12:06.597Z INFO  api-gw request_id=a10786341718 GET /v1/orders/7229 200 26ms
+2026-12-26T14:12:08.841Z INFO  worker-1 heartbeat ok queue_depth=36
+2026-12-26T14:12:10.970Z INFO  worker-2 heartbeat ok queue_depth=1
+2026-12-26T14:12:12.451Z INFO  api-gw request_id=69b726c432f6 GET /v1/orders/4340 200 60ms
+2026-12-26T14:12:14.513Z INFO  worker-4 heartbeat ok queue_depth=3
+2026-12-26T14:12:16.722Z INFO  api-gw request_id=8f9635145890 GET /v1/orders/6325 200 69ms
+2026-12-26T14:12:18.538Z INFO  api-gw request_id=2c55f4e95734 GET /v1/orders/8531 200 76ms
+2026-12-26T14:12:20.350Z INFO  api-gw request_id=c5a1ad05b912 GET /v1/orders/5331 200 86ms
+2026-12-26T14:12:22.495Z INFO  api-gw request_id=476c3f1be0d0 GET /v1/orders/5890 200 36ms
+2026-12-26T14:12:24.964Z DEBUG db-pool connections active=14 idle=4
+2026-12-26T14:12:26.721Z INFO  api-gw request_id=7d2fb47a1c5b GET /v1/orders/6194 200 69ms
+2026-12-26T14:12:28.357Z INFO  worker-3 heartbeat ok queue_depth=18
+2026-12-26T14:12:30.124Z INFO  worker-4 heartbeat ok queue_depth=25
+2026-12-26T14:12:32.838Z INFO  api-gw request_id=cdfbc5e78b23 GET /v1/orders/3399 200 45ms
+2026-12-26T14:12:34.043Z INFO  api-gw request_id=143bb6d1f6bb GET /v1/orders/6674 200 64ms
+2026-12-26T14:12:36.671Z INFO  api-gw request_id=36c77aa4f052 GET /v1/orders/4310 200 76ms
+2026-12-26T14:12:38.277Z DEBUG db-pool connections active=13 idle=2
+2026-12-26T14:12:40.111Z INFO  worker-2 heartbeat ok queue_depth=15
+2026-12-26T14:12:42.051Z INFO  worker-2 heartbeat ok queue_depth=40
+2026-12-26T14:12:44.238Z INFO  api-gw request_id=548e69ce1e4e GET /v1/orders/8739 200 20ms
+2026-12-26T14:12:46.697Z INFO  worker-1 heartbeat ok queue_depth=35
+2026-12-26T14:12:48.951Z INFO  api-gw request_id=ef5ea723fb72 GET /v1/orders/8793 200 69ms
+2026-12-26T14:12:50.666Z INFO  api-gw request_id=4988f6c31218 GET /v1/orders/6262 200 44ms
+2026-12-26T14:12:52.661Z INFO  api-gw request_id=16e6c4cb294f GET /v1/orders/4804 200 76ms
+2026-12-26T14:12:54.756Z INFO  worker-1 heartbeat ok queue_depth=11
+2026-12-26T14:12:56.427Z DEBUG db-pool connections active=10 idle=0
+2026-12-26T14:12:58.856Z INFO  api-gw request_id=2fb27ed17aab GET /v1/orders/5742 200 12ms
+2026-12-26T14:13:00.009Z INFO  api-gw request_id=1b789a4ffc0c GET /v1/orders/6489 200 44ms
+2026-12-26T14:13:02.465Z DEBUG db-pool connections active=20 idle=2
+2026-12-26T14:13:04.871Z INFO  api-gw request_id=315c45d8a6ad GET /v1/orders/2845 200 50ms
+2026-12-26T14:13:06.166Z INFO  worker-3 heartbeat ok queue_depth=11
+2026-12-26T14:13:08.014Z INFO  worker-3 heartbeat ok queue_depth=36
+2026-12-26T14:13:10.690Z INFO  worker-2 heartbeat ok queue_depth=39
+2026-12-26T14:13:12.876Z INFO  worker-4 heartbeat ok queue_depth=27
+2026-12-26T14:13:14.527Z INFO  api-gw request_id=ab54669d01ff GET /v1/orders/2562 200 31ms
+2026-12-26T14:13:16.143Z INFO  api-gw request_id=3f80ef9240b6 GET /v1/orders/1111 200 41ms
+2026-12-26T14:13:18.392Z INFO  api-gw request_id=4459c0f63229 GET /v1/orders/6400 200 46ms
+2026-12-26T14:13:20.596Z INFO  worker-1 heartbeat ok queue_depth=16
+2026-12-26T14:13:22.669Z INFO  api-gw request_id=0fe73c7e5368 GET /v1/orders/2936 200 67ms
+2026-12-26T14:13:24.314Z INFO  api-gw request_id=80a5afa28559 GET /v1/orders/6095 200 23ms
+2026-12-26T14:13:26.654Z DEBUG db-pool connections active=14 idle=5
+2026-12-26T14:13:28.629Z INFO  api-gw request_id=2231f5159494 GET /v1/orders/8834 200 27ms
+2026-12-26T14:13:30.465Z INFO  worker-3 heartbeat ok queue_depth=26
+2026-12-26T14:13:32.718Z INFO  api-gw request_id=c1e178883058 GET /v1/orders/9806 200 35ms
+2026-12-26T14:13:34.780Z INFO  api-gw request_id=9887c1369c65 GET /v1/orders/2341 200 75ms
+2026-12-26T14:13:36.457Z INFO  api-gw request_id=13fe5c9deee0 GET /v1/orders/2838 200 15ms
+2026-12-26T14:13:38.848Z INFO  api-gw request_id=33c08167999f GET /v1/orders/9792 200 27ms
+2026-12-26T14:13:40.168Z INFO  api-gw request_id=711c85351a69 GET /v1/orders/2904 200 34ms
+2026-12-26T14:13:42.734Z INFO  worker-1 heartbeat ok queue_depth=32
+2026-12-26T14:13:44.456Z INFO  worker-4 heartbeat ok queue_depth=8
+2026-12-26T14:13:46.525Z INFO  api-gw request_id=0ec7905c7bdd GET /v1/orders/8575 200 47ms
+2026-12-26T14:13:48.740Z INFO  api-gw request_id=d10341241bb4 GET /v1/orders/1049 200 35ms
+2026-12-26T14:13:50.592Z INFO  api-gw request_id=58336c776e95 GET /v1/orders/2044 200 77ms
+2026-12-26T14:13:52.061Z DEBUG db-pool connections active=7 idle=7
+2026-12-26T14:13:54.032Z INFO  api-gw request_id=c4db2e13418d GET /v1/orders/3218 200 90ms
+2026-12-26T14:13:56.746Z INFO  worker-4 heartbeat ok queue_depth=23
+2026-12-26T14:13:58.912Z INFO  api-gw request_id=eac8de9f6f5b GET /v1/orders/7184 200 56ms

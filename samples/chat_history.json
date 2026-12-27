@@ -1,0 +1,102 @@
+[
+ {
+  "role": "user",
+  "content": "Question 1: can you explain how pricing works for our team of 5 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 2: can you explain how refunds works for our team of 6 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 3: can you explain how security works for our team of 7 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 4: can you explain how export works for our team of 8 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 5: can you explain how limits works for our team of 9 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 6: can you explain how onboarding works for our team of 10 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 7: can you explain how pricing works for our team of 11 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Sure. Plans are billed monthly. The Team plan costs $30 per seat and includes shared workspaces, while the Business plan adds single sign-on and audit logs for $55 per seat. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 8: can you explain how refunds works for our team of 12 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Sure. Customers can request a refund within 14 days of purchase. Refunds go back to the original payment method and usually arrive within five business days. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 9: can you explain how security works for our team of 13 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Sure. All data is encrypted at rest with AES-256 and in transit with TLS 1.3. Access to production systems requires hardware security keys and is reviewed every quarter. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 10: can you explain how export works for our team of 14 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Sure. Workspace owners can export every document as Markdown or PDF from Settings, then Export. Large exports are emailed as a zip file once they finish. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 11: can you explain how limits works for our team of 15 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Sure. Each workspace can hold up to 50,000 documents. Files larger than 250 MB cannot be uploaded, and the API allows 600 requests per minute per token. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Question 12: can you explain how onboarding works for our team of 16 people? I want the details because we are deciding this week."
+ },
+ {
+  "role": "assistant",
+  "content": "Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Sure. New members receive an invite email that expires after seven days. Admins can resend the invite or change the member's role at any time from the Members page. Let me know if you need anything else."
+ },
+ {
+  "role": "user",
+  "content": "Thanks. Last one: what's the upload size limit?"
+ }
+]
